@@ -1,0 +1,31 @@
+{
+  "name": "vicky-receptionist",
+  "version": "1.0.0",
+  "description": "Vicky AI voice receptionist v1",
+  "main": "backend/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "check": "node --check backend/server.js"
+  },
+  "keywords": [
+    "vapi",
+    "twilio",
+    "openai",
+    "supabase",
+    "voice-receptionist"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.3",
+    "cors": "^2.8.6",
+    "dayjs": "^1.11.20",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "openai": "^6.36.0",
+    "twilio": "^6.0.1"
+  }
+}

@@ -1,0 +1,15 @@
+Person calls
+↓
+Vapi receives call
+↓
+Vicky talks
+↓
+Backend receives transcript
+↓
+OpenAI analyzes caller
+↓
+Summary generated
+↓
+Data saved
+↓
+WhatsApp sent
